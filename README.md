@@ -1,22 +1,30 @@
-# raíz.
+# Raíces Sostenibles 🌱
 
 **Cultiva vida. Cuida el planeta.**
 
-Aplicación web progresiva (PWA) para aprender a elegir y cuidar plantas, llevar el registro personal de tu jardín en el navegador y consultar cifras ambientales y referencias botánicas con fuentes enlazadas.
+Raíces Sostenibles es una aplicación web progresiva (PWA) educativa para
+aprender a elegir y cuidar plantas, registrar el mantenimiento de un
+jardín personal desde el navegador y consultar información ambiental y
+botánica respaldada por fuentes enlazadas.
 
-- **Autor:** Melva P. Suarez.
-- **Repositorio:** https://github.com/MelvaSuarez29/raices-sostenibles.git
-- **Privacidad:** Los datos del panel **Mi jardín** y la preferencia de tema se almacenan únicamente en el `localStorage` del navegador (sin servidor ni cuentas).
-- **Licencia y derechos:** © 2026 Melva P. Suarez. La información citada pertenece a sus respectivas fuentes.
+[![Green Tech
+Developer](https://img.shields.io/badge/GREEN%20TECH-PWA%20%7C%20React-2E7D32?style=for-the-badge&logo=react&logoColor=white)](https://github.com/MelvaSuarez29/raices-sostenibles)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=20232A)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat&logo=vite&logoColor=white)](https://vite.dev/)
+[![PWA](https://img.shields.io/badge/PWA-Instalable-5A0FC8?style=flat&logo=pwa&logoColor=white)](https://web.dev/progressive-web-apps/)
 
-## 🌱 Proyectos destacados
+> **Nota:** "Green Tech Developer" es una insignia visual personalizada
+> creada con Shields.io para identificar el enfoque ambiental del
+> proyecto. No es un logro oficial (*Achievement*) otorgado por GitHub.
 
-[![Green Tech Developer](https://img.shields.io/badge/GREEN%20TECH-PWA%20%7C%20React-2E7D32?style=for-the-badge&logo=react&logoColor=white)](https://github.com/MelvaSuarez29/raices-sostenibles)
-
-**Raíces Sostenibles**
-
-Aplicación web progresiva para educación ambiental,
-cuidado de plantas y biodiversidad.
+-   **Autora:** Melva P. Suarez.
+-   **Repositorio:**
+    [MelvaSuarez29/raices-sostenibles](https://github.com/MelvaSuarez29/raices-sostenibles)
+-   **Privacidad:** los datos de **Mi jardín** y la preferencia de tema
+    se almacenan únicamente en el `localStorage` del navegador. La
+    aplicación no requiere cuentas ni un servidor para estas funciones.
+-   **Derechos:** © 2026 Melva P. Suarez. La información citada
+    pertenece a sus respectivas fuentes.
 
 ## Tabla de contenidos
 
@@ -364,10 +372,25 @@ Reglas aplicadas automáticamente al ejecutar `npm run lint` (`eslint.config.js`
 
 ## Despliegue
 
-Compatible con hosting estático como **Netlify** o **Vercel**:
+La aplicación puede publicarse en servicios de hosting estático
+compatibles, como Netlify o Vercel.
 
-1. Importa el repositorio.
-2. Comando de compilación: `npm run build`
-3. Carpeta de publicación: `dist`
+Configuración habitual:
 
-> La información sobre plantas es orientativa. **Ante una ingestión, contacta a tu veterinario.**
+1.  Importar el repositorio desde GitHub.
+2.  Establecer `npm run build` como comando de compilación.
+3.  Configurar `dist` como directorio de publicación.
+
+La aplicación no necesita un backend para las funciones descritas de
+**Mi jardín**, ya que sus datos se guardan en el navegador del usuario.
+Ten en cuenta que `localStorage` es específico de cada navegador y
+dispositivo; no sincroniza automáticamente los registros entre ellos.
+
+------------------------------------------------------------------------
+
+**Aviso:** la información sobre plantas es orientativa y no sustituye el
+criterio de un profesional. Ante una ingestión por parte de una mascota,
+contacta con tu veterinario.
+
+**© 2026 Melva P. Suarez.** La información citada pertenece a sus
+respectivas fuentes.
