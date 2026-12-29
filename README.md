@@ -9,7 +9,14 @@ Aplicación web progresiva (PWA) para aprender a elegir y cuidar plantas, llevar
 - **Privacidad:** Los datos del panel **Mi jardín** y la preferencia de tema se almacenan únicamente en el `localStorage` del navegador (sin servidor ni cuentas).
 - **Licencia y derechos:** © 2026 Melva P. Suarez. La información citada pertenece a sus respectivas fuentes.
 
----
+## 🌱 Proyectos destacados
+
+[![Green Tech Developer](https://img.shields.io/badge/GREEN%20TECH-PWA%20%7C%20React-2E7D32?style=for-the-badge&logo=react&logoColor=white)](https://github.com/MelvaSuarez29/raices-sostenibles)
+
+**Raíces Sostenibles**
+
+Aplicación web progresiva para educación ambiental,
+cuidado de plantas y biodiversidad.
 
 ## Tabla de contenidos
 
@@ -25,7 +32,6 @@ Aplicación web progresiva (PWA) para aprender a elegir y cuidar plantas, llevar
 10. [Resumen de auditoría (Fase 1 → Fase 2)](#resumen-de-auditoría-fase-1--fase-2)
 11. [Despliegue](#despliegue)
 
----
 
 ## Características
 
@@ -38,8 +44,6 @@ Aplicación web progresiva (PWA) para aprender a elegir y cuidar plantas, llevar
 - **Carga diferida (`React.lazy` + `Suspense`):** los paneles y secciones extensas (`MiJardin`, `PlanetaCifras`, `Aprende`, `Biodiversidad`, `Mascotas` y `Fuentes`) se cargan bajo demanda en chunks separados.
 - **Calidad de código:** fronteras entre capas verificadas con ESLint (`no-restricted-imports` y `no-restricted-globals`) y pruebas unitarias con Vitest para `domain` y `application`.
 
----
-
 ## Navegación
 
 - **Barra principal (escritorio):**
@@ -48,8 +52,6 @@ Aplicación web progresiva (PWA) para aprender a elegir y cuidar plantas, llevar
   - Controles: selector de tema claro/oscuro y botón **Mi jardín ↗**.
 - **Menú móvil/tablet:** botón hamburguesa con todos los enlaces agrupados, selector de tema y acceso directo a **Mi jardín**.
 - **Accesibilidad:** enlace inicial *"Saltar al contenido"*, etiquetas ARIA en todas las regiones, foco visible y navegación por teclado.
-
----
 
 ## Contenido completo de la página web
 
@@ -144,7 +146,6 @@ Catálogo completo cargado desde `src/infrastructure/data/sources.json` con:
 - *«© 2026 Anónimo. La información citada pertenece a sus respectivas fuentes.»*
 - Botón **Instalar app** (cuando el navegador dispara `beforeinstallprompt`) y enlace **Volver al inicio ↑**.
 
----
 
 ## Fuentes citadas y estado de verificación
 
@@ -172,8 +173,6 @@ Fecha de consulta de todas las fuentes: **`29-12-2026`**. No se copian párrafos
 | RHS4 | Royal Horticultural Society (RHS) | *Monstera deliciosa*: ficha botánica | — | rhs | `200 OK` |
 | RHS5 | Royal Horticultural Society (RHS) | Sansevieria (*Dracaena trifasciata*): ficha botánica | — | rhs | `200 OK` |
 
----
-
 ## Tecnologías
 
 - **React 19** y **Vite 8**
@@ -183,8 +182,6 @@ Fecha de consulta de todas las fuentes: **`29-12-2026`**. No se copian párrafos
 - **vite-plugin-pwa** (generación de Service Worker y manifiesto web con Workbox)
 - **ESLint 10** (calidad y cumplimiento estricto de fronteras por capas)
 - **Vitest 5** (pruebas unitarias)
-
----
 
 ## Cómo ejecutar el proyecto
 
@@ -215,7 +212,6 @@ npm run preview
 
 Abre la URL de vista previa (por defecto `http://localhost:4173`).
 
----
 
 ## Comandos disponibles
 
@@ -228,7 +224,6 @@ Abre la URL de vista previa (por defecto `http://localhost:4173`).
 | `npm run test` | Ejecuta las pruebas unitarias con Vitest (`domain` y `application`) |
 | `npm run test:watch` | Ejecuta Vitest en modo observación |
 
----
 
 ## Estructura completa del proyecto
 
@@ -355,7 +350,6 @@ Reglas aplicadas automáticamente al ejecutar `npm run lint` (`eslint.config.js`
 - `presentation` nunca importa `infrastructure` ni JSON directamente y nunca usa `localStorage` / `sessionStorage`.
 - Solo `app` conecta todas las capas.
 
----
 
 ## Resumen de auditoría (Fase 1 → Fase 2)
 
@@ -367,7 +361,6 @@ Reglas aplicadas automáticamente al ejecutar `npm run lint` (`eslint.config.js`
 - **Limpieza y rendimiento:** se agregó carga diferida (`React.lazy` + `Suspense`), se eliminó `.sr-only` duplicado en `AnimatedTitle.css`, se centralizó la importación de `Button.css`, se renombró `plantImages` a `monsteraImg`, se añadió `id="crecimiento"` y se corrigió el cierre por clic fuera en `Navbar`.
 - **Calidad:** se incorporaron reglas de frontera en ESLint y pruebas unitarias con Vitest (`11/11` pruebas pasando).
 
----
 
 ## Despliegue
 
