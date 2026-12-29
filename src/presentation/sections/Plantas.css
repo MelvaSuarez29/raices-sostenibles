@@ -1,0 +1,45 @@
+.plantas {
+  background: var(--bg-alt);
+  padding-block: 96px;
+  transition: background-color 300ms ease;
+}
+
+.plantas__intro {
+  color: var(--muted-alt);
+}
+
+.plantas__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.plantas__caution {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted-alt);
+}
+
+@media (max-width: 1199px) {
+  .plantas {
+    padding-block: 80px;
+  }
+
+  .plantas__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .plantas {
+    padding-block: 60px;
+  }
+
+  .plantas__grid {
+    grid-template-columns: 1fr;
+  }
+}

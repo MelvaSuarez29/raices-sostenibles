@@ -1,0 +1,89 @@
+.mascotas {
+  background: var(--bg-alt);
+  padding-block: 96px;
+  transition: background-color 300ms ease;
+}
+
+.mascotas__warning {
+  margin-bottom: 28px;
+  padding: 16px 22px;
+  border: 1px solid var(--danger-border);
+  border-radius: var(--radius-card);
+  background: var(--danger-bg);
+  color: var(--danger-text);
+  font-size: 0.95rem;
+}
+
+.mascota-card {
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--card);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mascota-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mascota-card__head h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.75rem;
+  color: var(--text);
+}
+
+.mascota-card__scientific {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--muted-alt);
+}
+
+.mascota-card__details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.mascota-card__details dt {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--number);
+}
+
+.mascota-card__details dd {
+  margin: 6px 0 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.mascota-card__source {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 767px) {
+  .mascotas {
+    padding-block: 60px;
+  }
+
+  .mascota-card {
+    padding: 22px;
+  }
+
+  .mascota-card__details {
+    grid-template-columns: 1fr;
+  }
+}

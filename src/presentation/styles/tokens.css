@@ -1,0 +1,95 @@
+:root {
+  --bg: #f5f5ed;
+  --bg-alt: #e7ecdd;
+  --card: #f5f5ed;
+  --surface-elevated: #fbfbf5;
+  --text: #203e2a;
+  --muted: #68715e;
+  --muted-alt: #5c6552;
+  --number: #6d795c;
+  --line: #d6dccb;
+  --btn-primary: #203e2a;
+  --btn-primary-hover: #172d1e;
+  --btn-primary-active: #102015;
+  --btn-primary-text: #f5f5ed;
+  --btn-theme: #e7ecdd;
+  --btn-theme-hover: #dde4cf;
+  --btn-theme-active: #cbd4b9;
+  --band: #203e2a;
+  --footer: #4d3e30;
+  --footer-muted: #e9dfcb;
+  --accent: #e9ca64;
+  --accent-hover: #dcb94b;
+  --accent-active: #c9a638;
+  --accent-text: #203e2a;
+  --manifesto-text: #f4f2da;
+  --on-band: #f5f5ed;
+  --habits-muted: #d9e1c9;
+  --habits-line: #53664b;
+  --warning-bg: #f7eed1;
+  --warning-border: #d9be63;
+  --warning-text: #4a3a10;
+  --danger-bg: #f7e6e1;
+  --danger-border: #c98672;
+  --danger-text: #6d2618;
+  --font-serif: 'Lora', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --container: 1440px;
+  --gutter: 64px;
+  --nav-height: 96px;
+  --radius-pill: 28px;
+  --radius-card: 20px;
+  --radius-note: 16px;
+  --radius-input: 12px;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #15231b;
+  --bg-alt: #1e3023;
+  --card: #15231b;
+  --surface-elevated: #1a2c21;
+  --text: #e0e8d3;
+  --muted: #b9c3ad;
+  --muted-alt: #b9c3ad;
+  --number: #b9c3ad;
+  --line: #3c4d3c;
+  --btn-primary: #294332;
+  --btn-primary-hover: #35543f;
+  --btn-primary-active: #42684e;
+  --btn-primary-text: #f5f5ed;
+  --btn-theme: #1e3023;
+  --btn-theme-hover: #2a4030;
+  --btn-theme-active: #36503d;
+  --band: #294332;
+  --footer: #2e291f;
+  --footer-muted: #ded4c1;
+  --accent: #e9ca64;
+  --accent-hover: #f0d67b;
+  --accent-active: #f5e09a;
+  --accent-text: #203e2a;
+  --manifesto-text: #f4f2da;
+  --on-band: #f5f5ed;
+  --habits-muted: #d9e1c9;
+  --habits-line: #53664b;
+  --warning-bg: #2e2a17;
+  --warning-border: #8a7432;
+  --warning-text: #f3e2a3;
+  --danger-bg: #35201c;
+  --danger-border: #9a5a48;
+  --danger-text: #f4c8bb;
+  color-scheme: dark;
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --gutter: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --gutter: 20px;
+    --nav-height: 72px;
+  }
+}

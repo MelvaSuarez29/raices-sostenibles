@@ -1,0 +1,228 @@
+.navbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  height: var(--nav-height);
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  transition: background-color 300ms ease, border-color 300ms ease;
+}
+
+.navbar__inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.navbar__logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.navbar__links > ul {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbar__links a,
+.navbar__more-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.navbar__links a:hover,
+.navbar__more-button:hover {
+  opacity: 0.72;
+}
+
+.navbar__more {
+  position: relative;
+}
+
+.navbar__chevron {
+  display: inline-block;
+  font-size: 0.85em;
+  transition: transform 150ms ease;
+}
+
+.navbar__chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.navbar__dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 210px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-note);
+  background: var(--card);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 110;
+}
+
+.navbar__dropdown a {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 150ms ease;
+}
+
+.navbar__dropdown a:hover {
+  opacity: 1;
+  background: var(--bg-alt);
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.navbar__cta {
+  font-size: 0.875rem;
+}
+
+.navbar__menu-button {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--btn-theme);
+  cursor: pointer;
+}
+
+.navbar__menu-button span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: var(--text);
+  border-radius: 2px;
+}
+
+.navbar__mobile {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: calc(100vh - var(--nav-height));
+  overflow-y: auto;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  padding: 1rem var(--gutter) 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.navbar__mobile ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar__mobile a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.navbar__mobile-heading {
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--number);
+}
+
+.navbar__mobile-secondary {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 16px;
+}
+
+.navbar__mobile-secondary a {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.navbar__mobile .btn {
+  width: 100%;
+}
+
+@media (max-width: 1199px) {
+  .navbar__links {
+    display: none;
+  }
+
+  .navbar__menu-button {
+    display: flex;
+  }
+}
+
+@media (max-width: 767px) {
+  .navbar__logo {
+    font-size: 2rem;
+  }
+
+  .navbar__actions .theme-toggle,
+  .navbar__actions .navbar__cta {
+    display: none;
+  }
+
+  .navbar__mobile .theme-toggle {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .navbar__mobile .theme-toggle {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .navbar__actions .navbar__cta {
+    display: none;
+  }
+}

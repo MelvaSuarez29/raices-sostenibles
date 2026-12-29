@@ -1,0 +1,119 @@
+.crecimiento {
+  padding-block: 96px;
+}
+
+.crecimiento__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.crecimiento__header {
+  margin-bottom: 0;
+}
+
+.crecimiento__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.crecimiento__table thead th {
+  padding: 0 0 16px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--number);
+}
+
+.crecimiento__table tbody th,
+.crecimiento__table tbody td {
+  padding: 20px 12px 20px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  color: var(--text);
+}
+
+.crecimiento__table tbody th {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.125rem;
+}
+
+.crecimiento__notes {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.crecimiento__notes p {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted-alt);
+}
+
+@media (max-width: 1199px) {
+  .crecimiento {
+    padding-block: 80px;
+  }
+
+  .crecimiento__grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}
+
+@media (max-width: 767px) {
+  .crecimiento {
+    padding-block: 60px;
+  }
+
+  .crecimiento__table,
+  .crecimiento__table tbody,
+  .crecimiento__table tr,
+  .crecimiento__table th,
+  .crecimiento__table td {
+    display: block;
+  }
+
+  .crecimiento__table thead {
+    display: none;
+  }
+
+  .crecimiento__table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .crecimiento__table tbody tr {
+    padding: 18px 20px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-card);
+    background: var(--card);
+  }
+
+  .crecimiento__table tbody th,
+  .crecimiento__table tbody td {
+    border-bottom: 0;
+    padding: 6px 0;
+  }
+
+  .crecimiento__table tbody th[data-label]::before,
+  .crecimiento__table tbody td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted-alt);
+    margin-bottom: 2px;
+  }
+}

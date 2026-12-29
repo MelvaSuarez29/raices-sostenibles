@@ -1,0 +1,15 @@
+.animated-title__words {
+  display: inline;
+}
+
+.animated-title__slot {
+  display: inline-block;
+}
+
+.animated-title__slot:not(:last-child) {
+  margin-right: 0.28em;
+}
+
+.animated-title__word {
+  display: inline-block;
+}

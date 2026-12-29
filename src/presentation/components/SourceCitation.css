@@ -1,0 +1,17 @@
+.source-citation {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted-alt);
+}
+
+.source-citation__link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--line);
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+.source-citation__link:hover {
+  color: var(--text);
+  text-decoration-color: currentColor;
+}
