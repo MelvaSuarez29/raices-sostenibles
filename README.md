@@ -4,9 +4,10 @@
 
 Aplicación web progresiva (PWA) para aprender a elegir y cuidar plantas, llevar el registro personal de tu jardín en el navegador y consultar cifras ambientales y referencias botánicas con fuentes enlazadas.
 
-- **Autor y responsable editorial:** Anónimo.
+- **Autor:** Melva P. Suarez.
+- **Repositorio:** https://github.com/MelvaSuarez29/raices-sostenibles.git
 - **Privacidad:** Los datos del panel **Mi jardín** y la preferencia de tema se almacenan únicamente en el `localStorage` del navegador (sin servidor ni cuentas).
-- **Licencia y derechos:** © 2026 Anónimo. La información citada pertenece a sus respectivas fuentes.
+- **Licencia y derechos:** © 2026 Melva P. Suarez. La información citada pertenece a sus respectivas fuentes.
 
 ---
 
