@@ -5,7 +5,15 @@ export default function Cuidados({ cuidados }) {
   return (
     <section className="cuidados" id="cuidados" aria-labelledby="cuidados-title">
       <div className="container">
-        <div className="section-header">
+        <div className="section-header section-header--with-icon">
+          <img
+            src="/icons/icon-3.png"
+            alt=""
+            aria-hidden="true"
+            className="section-header__icon"
+            width="44"
+            height="44"
+          />
           <p className="section-label">{cuidados.label}</p>
           <AnimatedTitle
             id="cuidados-title"

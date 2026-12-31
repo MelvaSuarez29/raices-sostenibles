@@ -6,7 +6,15 @@ export default function Plantas({ plantas }) {
   return (
     <section className="plantas" id="plantas" aria-labelledby="plantas-title">
       <div className="container">
-        <div className="section-header">
+        <div className="section-header section-header--with-icon">
+          <img
+            src="/icons/icon-6.svg"
+            alt=""
+            aria-hidden="true"
+            className="section-header__icon"
+            width="44"
+            height="44"
+          />
           <p className="section-label">{plantas.label}</p>
           <AnimatedTitle
             id="plantas-title"

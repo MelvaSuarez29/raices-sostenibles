@@ -782,7 +782,15 @@ export default function MiJardin({ copy, gardenRepository }) {
       aria-labelledby="mi-jardin-title"
     >
       <div className="container">
-        <div className="section-header">
+        <div className="section-header section-header--with-icon">
+          <img
+            src="/icons/icon-4.png"
+            alt=""
+            aria-hidden="true"
+            className="section-header__icon"
+            width="44"
+            height="44"
+          />
           <p className="section-label">{copy.label}</p>
           <AnimatedTitle
             id="mi-jardin-title"

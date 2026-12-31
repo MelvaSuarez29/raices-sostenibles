@@ -105,6 +105,14 @@ export default function Hero({ hero }) {
                     }
               }
             >
+              <img
+                src="/icons/icon-2.png"
+                alt=""
+                aria-hidden="true"
+                className="hero__note-icon"
+                width="28"
+                height="28"
+              />
               <span className="hero__note-title">{hero.floatTitle}</span>
               <span className="hero__note-subtitle">{hero.floatSubtitle}</span>
             </motion.div>

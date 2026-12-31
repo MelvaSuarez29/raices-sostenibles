@@ -109,6 +109,13 @@ textarea {
   max-width: 760px;
 }
 
+.section-header--with-icon .section-header__icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 4px;
+}
+
 .section-label {
   font-family: var(--font-sans);
   font-size: 0.75rem;

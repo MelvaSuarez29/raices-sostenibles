@@ -5,7 +5,15 @@ export default function Habitos({ habitos }) {
   return (
     <section className="habitos band" id="planeta" aria-labelledby="habitos-title">
       <div className="container">
-        <div className="section-header">
+        <div className="section-header section-header--with-icon">
+          <img
+            src="/icons/icon-5.svg"
+            alt=""
+            aria-hidden="true"
+            className="section-header__icon"
+            width="44"
+            height="44"
+          />
           <p className="section-label">{habitos.label}</p>
           <AnimatedTitle
             id="habitos-title"

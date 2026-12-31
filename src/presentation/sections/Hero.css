@@ -97,6 +97,13 @@
   gap: 2px;
 }
 
+.hero__note-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  margin-bottom: 6px;
+}
+
 .hero__note-title {
   font-family: var(--font-serif);
   font-style: italic;
